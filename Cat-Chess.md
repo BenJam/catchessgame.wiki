@@ -1,4 +1,3 @@
-# Cat Chess
 A battle for cat-supremacy in the city, from the streets to the rooftops: Build the city that your gang of cats will move, climb and scuffle through for the best vantage points.
 
 ***
