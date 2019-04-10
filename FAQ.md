@@ -1,0 +1,1 @@
+Got a question? contact us as [hello@catchessgame.com](mailto:hello@catchessgame.com) and we'll add it to the FAQ right here. 
